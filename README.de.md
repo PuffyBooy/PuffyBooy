@@ -101,6 +101,7 @@ Ich bin Schüler aus Wien und baue echte Software für echte Menschen. Die meist
 <table>
 <tr><td width="200"><b>📰 Journalismus</b></td><td>Schülerjournalist bei <i>campus a college</i>; Games-Journalist, teste Spiele auf PS5, PC, Meta Quest und Switch</td></tr>
 <tr><td width="200"><b>⛵ Segeln</b></td><td>Segellehrer am Attersee, Oberösterreich</td></tr>
+<tr><td width="200"><b>🎤 Tech Talks</b></td><td>Helfe beim Eventmanagement für Tech Talks mit</td></tr>
 <tr><td width="200"><b>🎉 Eventorganisation</b></td><td>Im Komitee für den Maturaball 2027 meiner Schule: WordPress-Website gebaut, Sponsoring betreut</td></tr>
 </table>
 

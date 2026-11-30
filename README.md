@@ -101,6 +101,7 @@ I'm a student from Vienna who builds real software for real people. Most of my p
 <table>
 <tr><td width="200"><b>📰 Journalism</b></td><td>Student journalist at <i>campus a college</i>; games journalist reviewing titles on PS5, PC, Meta Quest and Switch</td></tr>
 <tr><td width="200"><b>⛵ Sailing</b></td><td>Sailing instructor at Lake Attersee, Upper Austria</td></tr>
+<tr><td width="200"><b>🎤 Tech talks</b></td><td>Help out with event management for tech talks</td></tr>
 <tr><td width="200"><b>🎉 Event organisation</b></td><td>Committee member for my school's 2027 graduation ball: built the WordPress website and manage sponsorships</td></tr>
 </table>
 
