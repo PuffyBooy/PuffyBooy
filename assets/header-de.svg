@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" xmlns:c2pa="http://c2pa.org/manifest">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="0.6" stop-color="#0f1b33"/><stop offset="1" stop-color="#12284a"/></linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff7a59"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8FD3BC"/><stop offset="1" stop-color="#3FA383"/></linearGradient>
     <linearGradient id="wave1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b82f6" stop-opacity="0.35"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></linearGradient>
     <linearGradient id="wave2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.25"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04"/></pattern>
@@ -31,18 +31,18 @@
     <rect width="1200" height="300" fill="url(#bg)"/>
     <rect width="1200" height="300" fill="url(#grid)"/>
     <circle cx="620" cy="40" r="1.2" fill="#fff" class="s s0"/><circle cx="700" cy="90" r="1.7" fill="#fff" class="s s1"/><circle cx="770" cy="30" r="2.2" fill="#fff" class="s s2"/><circle cx="840" cy="120" r="1.2" fill="#fff" class="s s3"/><circle cx="560" cy="110" r="1.7" fill="#fff" class="s s0"/><circle cx="900" cy="60" r="2.2" fill="#fff" class="s s1"/><circle cx="480" cy="50" r="1.2" fill="#fff" class="s s2"/><circle cx="660" cy="150" r="1.7" fill="#fff" class="s s3"/><circle cx="1140" cy="150" r="2.2" fill="#fff" class="s s0"/><circle cx="1160" cy="40" r="1.2" fill="#fff" class="s s1"/>
-    <circle cx="1040" cy="70" r="140" fill="#ff7a59" opacity="0.05"/>
-    <circle cx="980" cy="40" r="60" fill="#ffb347" opacity="0.07"/>
+    <circle cx="1040" cy="70" r="140" fill="#3FA383" opacity="0.05"/>
+    <circle cx="980" cy="40" r="60" fill="#8FD3BC" opacity="0.07"/>
     <g class="sweep"><rect x="0" y="0" width="300" height="300" fill="url(#shine)" transform="skewX(-20)"/></g>
     <g transform="translate(0 24)"><g class="w1"><path d="M0 230 Q 100 205 200 230 T 400 230 T 600 230 T 800 230 T 1000 230 T 1200 230 T 1400 230 V300 H0Z" fill="url(#wave1)"/></g></g>
     <g class="boat"><g transform="translate(1010 186)" opacity="0.92">
       <path d="M30 0 L30 52 L2 52 Z" fill="#e2e8f0"/><path d="M34 8 L34 52 L58 52 Z" fill="url(#accent)"/><path d="M-4 58 H66 L56 70 H6 Z" fill="#cbd5e1"/>
     </g></g>
     <g transform="translate(0 20)"><g class="w2"><path d="M0 250 Q 120 228 240 250 T 480 250 T 720 250 T 960 250 T 1200 250 T 1440 250 V300 H0Z" fill="url(#wave2)"/></g></g>
-    <g class="fade d1"><text x="72" y="96" class="m" font-size="18" fill="#ffb347">~/PuffyBooy $ whoami<tspan class="cur">▍</tspan></text></g>
+    <g class="fade d1"><text x="72" y="96" class="m" font-size="18" fill="#8FD3BC">~/PuffyBooy $ whoami<tspan class="cur">▍</tspan></text></g>
     <g class="fade d2"><text x="70" y="160" class="t" font-size="56" font-weight="800" fill="#f8fafc" letter-spacing="-1">Alexander Höbe</text></g>
     <g class="fade d3"><rect x="72" y="182" width="88" height="5" rx="2.5" fill="url(#accent)"/></g>
-    <text x="72" y="222" class="t role r0" font-size="24" font-weight="600" fill="url(#accent)" opacity="1">Full-Stack-Entwickler</text><text x="72" y="222" class="t role r1" font-size="24" font-weight="600" fill="url(#accent)" opacity="0">Schülerjournalist</text><text x="72" y="222" class="t role r2" font-size="24" font-weight="600" fill="url(#accent)" opacity="0">Self-Hosting-Fan</text><text x="72" y="222" class="t role r3" font-size="24" font-weight="600" fill="url(#accent)" opacity="0">Segellehrer</text>
+    <text x="72" y="222" class="t role r0" font-size="24" font-weight="600" fill="url(#accent)" opacity="1">Full-Stack-Entwickler</text><text x="72" y="222" class="t role r1" font-size="24" font-weight="600" fill="url(#accent)" opacity="0">Chefredakteur</text><text x="72" y="222" class="t role r2" font-size="24" font-weight="600" fill="url(#accent)" opacity="0">Self-Hosting-Fan</text><text x="72" y="222" class="t role r3" font-size="24" font-weight="600" fill="url(#accent)" opacity="0">Segellehrer</text>
     <g class="fade d3">
       <g transform="translate(830 74)">
         <rect x="0" y="-18" width="247" height="30" rx="15" fill="#0b1220" fill-opacity=".6" stroke="#22c55e" stroke-opacity=".35"/>

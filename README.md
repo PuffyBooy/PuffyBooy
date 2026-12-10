@@ -1,20 +1,21 @@
 <p align="right"><sub><b>🇬🇧 English</b> · <a href="README.de.md">🇦🇹 Deutsch</a></sub></p>
 
 <p align="center">
-  <img src="assets/header.svg" alt="Alexander Höbe, full-stack developer, student journalist and sailing instructor from Vienna" width="100%">
+  <img src="assets/header.svg" alt="Alexander Höbe, full-stack developer, editor-in-chief and sailing instructor from Vienna" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://prepped.at"><img src="https://img.shields.io/badge/Live-prepped.at-ff7a59?style=for-the-badge&logo=googlechrome&logoColor=white" alt="prepped.at"></a>
+  <a href="https://prepped.at"><img src="https://img.shields.io/badge/Live-prepped.at-3FA383?style=for-the-badge&logo=googlechrome&logoColor=white" alt="prepped.at"></a>
   <a href="https://puffybooy.github.io/novritsch-konfigurator/"><img src="https://img.shields.io/badge/3D_Demo-Novritsch_Configurator-60a5fa?style=for-the-badge&logo=threedotjs&logoColor=white" alt="3D demo"></a>
+  <a href="https://www.linkedin.com/in/alexanderhoebe"><img src="https://img.shields.io/badge/LinkedIn-Alexander_Höbe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ## 👋 About me
 
-I'm a student from Vienna who builds real software for real people. Most of my projects start with a problem I run into myself, at school, in my newsroom or at home, and end up as working, self-hosted products that other people actually use.
+I'm a developer and editor-in-chief from Vienna who builds real software for real people. Most of my projects start with a problem I run into myself, at school, in my newsroom or at home, and end up as working, self-hosted products that other people actually use.
 
 - 🎓 Built **Prepped**, a learning platform with an AI tutor that is live for my school
-- 📰 Write for **campus a college**, a student newspaper in Austria, and build tools for its team
+- 📰 Editor-in-Chief of **campus a college**, an Austrian student newspaper (edition a), and I build the tools its newsroom runs on
 - 🖥️ Run my own servers on Ubuntu, Oracle Cloud and a Raspberry Pi, all deployed with Docker
 - ⛵ Work as a sailing instructor at Lake Attersee in summer
 
@@ -94,15 +95,15 @@ I'm a student from Vienna who builds real software for real people. Most of my p
 
 ## 🗣️ Languages
 
-<img src="assets/languages.svg" alt="German native, English C1 Advanced (Cambridge), Spanish B1" width="568">
+<img src="assets/languages.svg" alt="German native, English C1 Advanced (Cambridge), Spanish B2" width="568">
 
 ## 🧭 Beyond code
 
 <table>
-<tr><td width="200"><b>📰 Journalism</b></td><td>Student journalist at <i>campus a college</i>; games journalist reviewing titles on PS5, PC, Meta Quest and Switch</td></tr>
+<tr><td width="200"><b>📰 Journalism</b></td><td>Editor-in-Chief at <i>campus a college</i>: editing, writing, social media and video; occasional writer for <i>campus a</i>; games journalist on PS5, PC, Meta Quest and Switch</td></tr>
 <tr><td width="200"><b>⛵ Sailing</b></td><td>Sailing instructor at Lake Attersee, Upper Austria</td></tr>
-<tr><td width="200"><b>🎤 Tech talks</b></td><td>Help out with event management for tech talks</td></tr>
-<tr><td width="200"><b>🎉 Event organisation</b></td><td>Committee member for my school's 2027 graduation ball: built the WordPress website and manage sponsorships</td></tr>
+<tr><td width="200"><b>🎤 Tech talks</b></td><td>Event organisation at TechTalk (part-time)</td></tr>
+<tr><td width="200"><b>🎉 Event organisation</b></td><td>Committee member for my school's 2027 graduation ball: built the WordPress website and manage sponsorships<br>Community project <i>Compassion</i>: two weeks volunteering at a retirement home</td></tr>
 </table>
 
 ---
@@ -110,8 +111,8 @@ I'm a student from Vienna who builds real software for real people. Most of my p
 ## 📈 GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PuffyBooy&show_icons=true&hide_border=true&bg_color=0b1220&title_color=ffb347&icon_color=ff7a59&text_color=cbd5e1&count_private=true" height="165" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PuffyBooy&layout=compact&hide_border=true&bg_color=0b1220&title_color=ffb347&text_color=cbd5e1" height="165" alt="Top languages">
+  <img src="https://github-readme-stats.vercel.app/api?username=PuffyBooy&show_icons=true&hide_border=true&bg_color=0b1220&title_color=8FD3BC&icon_color=3FA383&text_color=cbd5e1&count_private=true" height="165" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PuffyBooy&layout=compact&hide_border=true&bg_color=0b1220&title_color=8FD3BC&text_color=cbd5e1" height="165" alt="Top languages">
 </p>
 
 <p align="center"><sub>Always building something. Open to internships and collaborations.</sub></p>

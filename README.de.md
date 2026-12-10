@@ -1,20 +1,21 @@
 <p align="right"><sub><a href="README.md">🇬🇧 English</a> · <b>🇦🇹 Deutsch</b></sub></p>
 
 <p align="center">
-  <img src="assets/header-de.svg" alt="Alexander Höbe, Full-Stack-Entwickler, Schülerjournalist und Segellehrer aus Wien" width="100%">
+  <img src="assets/header-de.svg" alt="Alexander Höbe, Full-Stack-Entwickler, Chefredakteur und Segellehrer aus Wien" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://prepped.at"><img src="https://img.shields.io/badge/Live-prepped.at-ff7a59?style=for-the-badge&logo=googlechrome&logoColor=white" alt="prepped.at"></a>
+  <a href="https://prepped.at"><img src="https://img.shields.io/badge/Live-prepped.at-3FA383?style=for-the-badge&logo=googlechrome&logoColor=white" alt="prepped.at"></a>
   <a href="https://puffybooy.github.io/novritsch-konfigurator/"><img src="https://img.shields.io/badge/3D_Demo-Novritsch_Configurator-60a5fa?style=for-the-badge&logo=threedotjs&logoColor=white" alt="3D demo"></a>
+  <a href="https://www.linkedin.com/in/alexanderhoebe"><img src="https://img.shields.io/badge/LinkedIn-Alexander_Höbe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ## 👋 Über mich
 
-Ich bin Schüler aus Wien und baue echte Software für echte Menschen. Die meisten meiner Projekte beginnen mit einem Problem, das ich selbst habe, in der Schule, in der Redaktion oder zu Hause, und werden zu fertigen, selbst gehosteten Produkten, die andere wirklich verwenden.
+Ich bin Entwickler und Chefredakteur aus Wien und baue echte Software für echte Menschen. Die meisten meiner Projekte beginnen mit einem Problem, das ich selbst habe, in der Schule, in der Redaktion oder zu Hause, und werden zu fertigen, selbst gehosteten Produkten, die andere wirklich verwenden.
 
 - 🎓 Habe **Prepped** gebaut, eine Lernplattform mit KI-Tutor, die für meine Schule live ist
-- 📰 Schreibe für **campus a college**, eine Schülerzeitung in Österreich, und baue Tools für das Team
+- 📰 Chefredakteur von **campus a college**, einer österreichischen Schüler:innenzeitung (edition a), und ich baue die Tools, mit denen die Redaktion arbeitet
 - 🖥️ Betreibe eigene Server mit Ubuntu, Oracle Cloud und einem Raspberry Pi, alles mit Docker
 - ⛵ Arbeite im Sommer als Segellehrer am Attersee
 
@@ -94,15 +95,15 @@ Ich bin Schüler aus Wien und baue echte Software für echte Menschen. Die meist
 
 ## 🗣️ Sprachen
 
-<img src="assets/languages-de.svg" alt="German native, English C1 Advanced (Cambridge), Spanish B1" width="568">
+<img src="assets/languages-de.svg" alt="German native, English C1 Advanced (Cambridge), Spanish B2" width="568">
 
 ## 🧭 Abseits vom Code
 
 <table>
-<tr><td width="200"><b>📰 Journalismus</b></td><td>Schülerjournalist bei <i>campus a college</i>; Games-Journalist, teste Spiele auf PS5, PC, Meta Quest und Switch</td></tr>
+<tr><td width="200"><b>📰 Journalismus</b></td><td>Chefredakteur bei <i>campus a college</i>: Redigieren, Schreiben, Social Media und Video; gelegentlich Texte für <i>campus a</i>; Games-Journalist, teste Spiele auf PS5, PC, Meta Quest und Switch</td></tr>
 <tr><td width="200"><b>⛵ Segeln</b></td><td>Segellehrer am Attersee, Oberösterreich</td></tr>
-<tr><td width="200"><b>🎤 Tech Talks</b></td><td>Helfe beim Eventmanagement für Tech Talks mit</td></tr>
-<tr><td width="200"><b>🎉 Eventorganisation</b></td><td>Im Komitee für den Maturaball 2027 meiner Schule: WordPress-Website gebaut, Sponsoring betreut</td></tr>
+<tr><td width="200"><b>🎤 Tech Talks</b></td><td>Eventorganisation bei TechTalk (Teilzeit)</td></tr>
+<tr><td width="200"><b>🎉 Eventorganisation</b></td><td>Im Komitee für den Maturaball 2027 meiner Schule: WordPress-Website gebaut, Sponsoring betreut<br>Sozialprojekt <i>Compassion</i>: zwei Wochen ehrenamtlich in einem Altersheim</td></tr>
 </table>
 
 ---
@@ -110,8 +111,8 @@ Ich bin Schüler aus Wien und baue echte Software für echte Menschen. Die meist
 ## 📈 GitHub-Aktivität
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PuffyBooy&show_icons=true&hide_border=true&bg_color=0b1220&title_color=ffb347&icon_color=ff7a59&text_color=cbd5e1&count_private=true" height="165" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PuffyBooy&layout=compact&hide_border=true&bg_color=0b1220&title_color=ffb347&text_color=cbd5e1" height="165" alt="Top languages">
+  <img src="https://github-readme-stats.vercel.app/api?username=PuffyBooy&show_icons=true&hide_border=true&bg_color=0b1220&title_color=8FD3BC&icon_color=3FA383&text_color=cbd5e1&count_private=true" height="165" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PuffyBooy&layout=compact&hide_border=true&bg_color=0b1220&title_color=8FD3BC&text_color=cbd5e1" height="165" alt="Top languages">
 </p>
 
 <p align="center"><sub>Baue ständig an etwas. Offen für Praktika und Zusammenarbeit.</sub></p>
