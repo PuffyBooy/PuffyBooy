@@ -1,7 +1,7 @@
 <p align="right"><sub><a href="README.md">🇬🇧 English</a> · <b>🇦🇹 Deutsch</b></sub></p>
 
 <p align="center">
-  <img src="assets/header-de.svg" alt="Alexander Höbe, Full-Stack-Entwickler, Chefredakteur und Segellehrer aus Wien" width="100%">
+  <img src="assets/header-de.svg" alt="Alexander Höbe, Founder von Prepped, Full-Stack-Entwickler, Chefredakteur und Segellehrer aus Wien" width="100%">
 </p>
 
 <p align="center">
@@ -12,9 +12,9 @@
 
 ## 👋 Über mich
 
-Ich bin Entwickler und Chefredakteur aus Wien und baue echte Software für echte Menschen. Die meisten meiner Projekte beginnen mit einem Problem, das ich selbst habe, in der Schule, in der Redaktion oder zu Hause, und werden zu fertigen, selbst gehosteten Produkten, die andere wirklich verwenden.
+Ich bin Founder von Prepped, Entwickler und Chefredakteur aus Wien und baue echte Software für echte Menschen. Die meisten meiner Projekte beginnen mit einem Problem, das ich selbst habe, in der Schule, in der Redaktion oder zu Hause, und werden zu fertigen, selbst gehosteten Produkten, die andere wirklich verwenden.
 
-- 🎓 Habe **Prepped** gebaut, eine Lernplattform mit KI-Tutor, die für meine Schule live ist
+- 🎓 Founder von **[Prepped](https://prepped.at)**, einer Lernplattform mit KI-Tutor: gestartet an meiner Schule, jetzt für viele Schulen gebaut
 - 📰 Chefredakteur von **campus a college**, einer österreichischen Schüler:innenzeitung (edition a), und ich baue die Tools, mit denen die Redaktion arbeitet
 - 🖥️ Betreibe eigene Server mit Ubuntu, Oracle Cloud und einem Raspberry Pi, alles mit Docker
 - ⛵ Arbeite im Sommer als Segellehrer am Attersee

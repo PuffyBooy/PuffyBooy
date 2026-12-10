@@ -1,7 +1,7 @@
 <p align="right"><sub><b>🇬🇧 English</b> · <a href="README.de.md">🇦🇹 Deutsch</a></sub></p>
 
 <p align="center">
-  <img src="assets/header.svg" alt="Alexander Höbe, full-stack developer, editor-in-chief and sailing instructor from Vienna" width="100%">
+  <img src="assets/header.svg" alt="Alexander Höbe, founder of Prepped, full-stack developer, editor-in-chief and sailing instructor from Vienna" width="100%">
 </p>
 
 <p align="center">
@@ -12,9 +12,9 @@
 
 ## 👋 About me
 
-I'm a developer and editor-in-chief from Vienna who builds real software for real people. Most of my projects start with a problem I run into myself, at school, in my newsroom or at home, and end up as working, self-hosted products that other people actually use.
+I'm the founder of Prepped, a developer and an editor-in-chief from Vienna who builds real software for real people. Most of my projects start with a problem I run into myself, at school, in my newsroom or at home, and end up as working, self-hosted products that other people actually use.
 
-- 🎓 Built **Prepped**, a learning platform with an AI tutor that is live for my school
+- 🎓 Founder of **[Prepped](https://prepped.at)**, a learning platform with an AI tutor: started at my own school, now built for many schools
 - 📰 Editor-in-Chief of **campus a college**, an Austrian student newspaper (edition a), and I build the tools its newsroom runs on
 - 🖥️ Run my own servers on Ubuntu, Oracle Cloud and a Raspberry Pi, all deployed with Docker
 - ⛵ Work as a sailing instructor at Lake Attersee in summer

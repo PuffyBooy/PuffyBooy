@@ -42,7 +42,7 @@
     <g class="fade d1"><text x="72" y="96" class="m" font-size="18" fill="#8FD3BC">~/PuffyBooy $ whoami<tspan class="cur">▍</tspan></text></g>
     <g class="fade d2"><text x="70" y="160" class="t" font-size="56" font-weight="800" fill="#f8fafc" letter-spacing="-1">Alexander Höbe</text></g>
     <g class="fade d3"><rect x="72" y="182" width="88" height="5" rx="2.5" fill="url(#accent)"/></g>
-    <text x="72" y="222" class="t role r0" font-size="24" font-weight="600" fill="url(#accent)" opacity="1">Full-Stack-Entwickler</text><text x="72" y="222" class="t role r1" font-size="24" font-weight="600" fill="url(#accent)" opacity="0">Chefredakteur</text><text x="72" y="222" class="t role r2" font-size="24" font-weight="600" fill="url(#accent)" opacity="0">Self-Hosting-Fan</text><text x="72" y="222" class="t role r3" font-size="24" font-weight="600" fill="url(#accent)" opacity="0">Segellehrer</text>
+    <text x="72" y="222" class="t role r0" font-size="24" font-weight="600" fill="url(#accent)" opacity="1">Founder von Prepped</text><text x="72" y="222" class="t role r1" font-size="24" font-weight="600" fill="url(#accent)" opacity="0">Chefredakteur</text><text x="72" y="222" class="t role r2" font-size="24" font-weight="600" fill="url(#accent)" opacity="0">Full-Stack-Entwickler</text><text x="72" y="222" class="t role r3" font-size="24" font-weight="600" fill="url(#accent)" opacity="0">Segellehrer</text>
     <g class="fade d3">
       <g transform="translate(830 74)">
         <rect x="0" y="-18" width="247" height="30" rx="15" fill="#0b1220" fill-opacity=".6" stroke="#22c55e" stroke-opacity=".35"/>
